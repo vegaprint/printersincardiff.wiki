@@ -1,6 +1,6 @@
-Surgeons in Southampton are the first in the UK to use 3D-printed models of patients’ livers to help them perform a complex cancer operation. 
+Surgeons in Southampton are the first in the UK to use 3D printed models of patients’ livers to help them perform a complex cancer operation. 
 
-Medics at University Hospital Southampton have been supported by the Planets Cancer Charity to help produce the models, which are tailored to each patient to plan surgery and to ensure the best outcomes from “irreversible steps” carried out during an operation. [printers in cardiff](https://vegaprint.co.uk/)
+Medics at University Hospital Southampton have been supported by the Planets Cancer Charity to help produce the models, which are tailored to each patient to plan surgery and to ensure the best outcomes from “irreversible steps” carried out during an operation.
 
 Data from CT and MRI scans of patients with hilar cholangiocarcinoma, a type of bile duct cancer, is used to create detailed physical models
 
